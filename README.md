@@ -1,4 +1,4 @@
-# Hi, I'm Kingsley 👋
+# Hi, I'm Kingsley 
 
 **Full-stack developer** in Benin City, Nigeria. I design, build and run production software end to end — backend, web, mobile, payments and servers — usually as the only engineer on the project.
 
